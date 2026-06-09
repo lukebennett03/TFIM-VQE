@@ -31,6 +31,7 @@ pip install -r requirements.txt
 Run the minimal example with:
 
 python Src/main.py
+```
 
 ## Notebooks
 
