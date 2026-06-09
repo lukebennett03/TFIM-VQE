@@ -1,0 +1,49 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE files
+.idea/
+.vscode/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Generated outputs
+Figures/
+figures/
+plots/
+outputs/
+results/
+
+# Large/saved data
+*.pkl
+*.pickle
+*.npy
+*.npz
+*.csv
+*.h5
+*.joblib
+
+# Project write-up / presentation files
+Presentation/
+*.pdf
+*.tex
+*.aux
+*.bbl
+*.blg
+*.out
+*.toc
+*.synctex.gz
+
+# Secrets / credentials
+.env
+qiskit-ibm.json
+secrets.json
+*.token
