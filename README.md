@@ -2,13 +2,9 @@
 
 Object-oriented Python implementation of variational quantum eigensolver simulations for the one-dimensional transverse field Ising model.
 
-This repository contains code developed as part of the accompanying project write-up: (insert arXiv ID once available). The project was initially developed using exploratory notebooks, which were later expanded into an object-oriented structure to make the simulations easier to run.
+This repository contains code developed as part of the accompanying research: (arXiv submission currently on hold. Will update with doi once accepted). The project was initially developed using exploratory notebooks, which were later expanded into an object-oriented structure to make the simulations easier to run.
 
 The original notebooks are also included. These provide more detailed examples of the development process and contain additional workflows, including error mitigation and execution on quantum hardware.
- 
-## Repository status
-
-This repository is currently private while the accompanying write-up is being prepared for arXiv upload.
 
 ## Structure
 
@@ -37,6 +33,9 @@ python Src/main.py
 
 The `Notebooks/` directory contains the original exploratory notebooks used during the project. These are not always written in the same object-oriented style as the reusable Python modules,
  but they are included for transparency and to provide additional examples for adaptation.
+
+## Data
+All accompanying data can be found at the following location [https://doi.org/10.5281/zenodo.20126040](https://doi.org/10.5281/zenodo.20126040)
 
 ## Further development
 
