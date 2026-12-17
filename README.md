@@ -40,7 +40,7 @@ All accompanying data can be found at the following location [https://doi.org/10
 ## Further development
 
 This work could benefit from several extensions. For the classical benchmarking, more advanced methods than exact diagonalisation would allow larger spin chains to be studied. 
-For the quantum algorithm, additional built-in ansatz choices could be implemented, such as `EfficientSU2`. If the number of spins/qubits is increased, adaptive ansatz methods may 
+For the quantum algorithm, additional built-in ansatz choices could be implemented. If the number of spins/qubits is increased, adaptive ansatz methods may 
 also lead to improved performance.
 
 The current implementation focuses primarily on local gradient-free optimisers. Future work could explore stochastic optimisers, such as differential evolution,
